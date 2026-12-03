@@ -12,6 +12,7 @@ langchain-groq>=1.1.1
 langchain-huggingface>=1.2.0
 langchain-openai>=1.1.7
 langchain-experimental>=0.4.1
+langchain-google-genai  
 
 # ── Embeddings / models ──
 sentence-transformers>=5.2.0

@@ -65,6 +65,10 @@ dependencies = [
     "arxiv>=2.4.0",
     "langgraph-cli[inmem]>=0.4.12",
     "ipykernel>=7.1.0",
+    "langchain-classic>=1.0.1",
+    "langchain-core>=1.2.7",
+    "numpy>=2.4.1",
+    "scikit-learn>=1.8.0",
 ]
 
 # ─────────────────────────────
